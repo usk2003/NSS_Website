@@ -1,16 +1,143 @@
-# React + Vite
+# NSS VNRVJIET Website 🌱
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official website for **National Service Scheme (NSS)**, VNR Vignana Jyothi Institute of Engineering and Technology (VNRVJIET).
+The platform showcases NSS activities, events, initiatives, and provides a medium for communication and outreach.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Features
 
-## React Compiler
+* Modern and responsive UI
+* Smooth animations using AOS
+* Event highlights and activity showcases
+* Contact form for queries and communication
+* Optimized for mobile, tablet, and desktop devices
+* Clean and scalable component-based architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+* React.js
+* Tailwind CSS
+* JavaScript (ES6+)
+* HTML5 & CSS3
+
+### Libraries & Tools
+
+* AOS (Animate On Scroll)
+* React Icons
+* Git & GitHub
+* Vite
+
+---
+
+## 📁 Project Structure
+
+```
+
+src/
+├── components/
+│   ├── Navbar/
+│   ├── Hero/
+│   ├── About/
+│   ├── Events/
+│   ├── Contact/
+│   └── Footer/
+├── assets/
+├── App.jsx
+├── main.jsx
+└── index.css
+
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```
+
+git clone https://github.com/usk2003/NSS_Website
+
+```
+
+### Navigate to the project folder
+
+```
+
+cd nss-vnrvjiet-website
+
+```
+
+### Install dependencies
+
+```
+
+npm install
+
+```
+
+### Run the development server
+
+```
+
+npm run dev
+
+```
+
+The application will be available at:
+
+```
+
+[http://localhost:5173](http://localhost:5173)
+
+```
+
+---
+
+## 🌐 Deployment
+
+This project can be deployed using Netlify or Vercel.
+
+Build command:
+
+```
+npm run build
+```
+# # #
+
+---
+
+## 🎯 Purpose
+
+* Digitally represent NSS VNRVJIET activities
+* Improve visibility and student engagement
+* Provide a centralized platform for announcements and events
+* Promote community service and social responsibility
+
+---
+
+## 👤 Maintained By
+
+**URLANA SURESH KUMAR**
+B.Tech CSE (AIML), VNR Vignana Jyothi Institute of Engineering and Technology
+
+* GitHub: [https://github.com/usk2003](https://github.com/usk2003)
+* LinkedIn: [https://linkedin.com/in/usk2003](https://linkedin.com/in/usk2003)
+
+---
+
+## 🤝 Contributions
+
+Contributions, suggestions, and improvements are welcome.
+You are free to fork the repository and submit pull requests.
+
+---
+
+## 📜 License
+
+This project is developed for academic and institutional purposes under NSS VNRVJIET.
