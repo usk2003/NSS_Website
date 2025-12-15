@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GLOBAL FONT SETUP */
+body {
+  @apply font-sans text-gray-800 bg-white antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading;
+}
+
+/* Global smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: fade animation */
+.fade-in {
+  @apply animate-fade-in;
+}
+
